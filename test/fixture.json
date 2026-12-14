@@ -1,0 +1,45 @@
+{
+  "sampleKind": "none",
+  "sampleFile": "sample.txt",
+  "sampleOptions": {},
+  "mock": {
+    "/rest/intl_interest_rate": {
+      "date": "2026-11-14",
+      "rates": [
+        {
+          "currency": "USD",
+          "term": "3M",
+          "rate": 4.31
+        },
+        {
+          "currency": "JPY",
+          "term": "3M",
+          "rate": 0.52
+        }
+      ],
+      "cost": 10
+    }
+  },
+  "expect": {
+    "통화": "USD",
+    "금리(%)": 4.31
+  },
+  "expectedRows": [
+    {
+      "통화": "USD",
+      "만기": "3M",
+      "금리(%)": 4.31,
+      "처리상태": "완료"
+    },
+    {
+      "통화": "JPY",
+      "만기": "3M",
+      "금리(%)": 0.52,
+      "처리상태": "완료"
+    }
+  ],
+  "expectedEndpoints": [
+    "/rest/intl_interest_rate"
+  ],
+  "expectedFirstParams": {}
+}

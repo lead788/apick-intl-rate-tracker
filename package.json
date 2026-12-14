@@ -1,0 +1,25 @@
+{
+  "name": "apick-intl-rate-tracker",
+  "version": "1.0.0",
+  "description": "해외 금리 비교표 — 통화·만기별 해외 금리를 표로 모아 통화별 최고·최저 금리를 비교합니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "intl-rate-tracker": "bin/intl-rate-tracker.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/intl-rate-tracker.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "finance",
+    "interest-rate"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}
